@@ -1,8 +1,8 @@
 from setuptools import find_packages, setup
 
 setup(
-    author="Marcin Kurczewski",
-    author_email="rr-@sakuya.pl",
+    author="Laura Kurczewska",
+    author_email="dash@bad.pink",
     name="drillsrs",
     long_description="Spaced repetition learning in CLI",
     version="0.3",

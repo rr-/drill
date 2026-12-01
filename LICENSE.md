@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2017 Marcin Kurczewski
+Copyright (c) 2017 Laura Kurczewska
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
